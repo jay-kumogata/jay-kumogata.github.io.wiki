@@ -6,7 +6,7 @@
 
 ### 2016-01-10
 
-ジャポニウム（原子番号：１１３）って，できても，すぐに消えちゃうのか．
+ジャポニウム（原子番号：113）って，できても，すぐに消えちゃうのか．
 
 ### 2016-01-16
 
@@ -171,8 +171,7 @@ Stepping into the virtual brain に参加を申し込みました！
 
 ### 2016-08-14
 
-ビットコインについて復習．　RT: ビットコインは未来のお金か？ (1/7) | Telescope Magazine 
-http://www.tel.co.jp/museum/magazine/public/140425_topics_03/ 
+ビットコインについて復習．　RT: ビットコインは未来のお金か？ (1/7) | [Telescope Magazine](http://www.tel.co.jp/museum/magazine/public/140425_topics_03/)
 
 ### 2016-08-17
 
@@ -187,8 +186,8 @@ http://www.tel.co.jp/museum/magazine/public/140425_topics_03/
 
 ### 2016-08-19
 
-PCデポ､｢サービス特化｣でつかんだ最高益　｢商品は他社で買っていただいて結構です｣ | 百貨店・量販店・総合スーパー - 東洋経済オンライン 
-http://toyokeizai.net/articles/-/99508 
+PCデポ､｢サービス特化｣でつかんだ最高益　｢商品は他社で買っていただいて結構です｣ | 百貨店・量販店・総合スーパー - 
+[東洋経済オンライン](http://toyokeizai.net/articles/-/99508)
 
 ### 2016-08-21
 
@@ -200,19 +199,18 @@ Nutanix Community Meetup #14 に参加を申し込みました！
 
 ### 2016-08-24
 
-【後藤弘茂のWeekly海外ニュース】チップカンファレンス「Hot Chips」で次世代京コンピュータなどが発表 - PC Watch
-http://pc.watch.impress.co.jp/docs/column/kaigai/1016341.html 
+【後藤弘茂のWeekly海外ニュース】チップカンファレンス「Hot Chips」で次世代京コンピュータなどが発表 - 
+[PC Watch](http://pc.watch.impress.co.jp/docs/column/kaigai/1016341.html)
 
 ### 2016-08-28
 
 勝利の日（2016/7/28）から1ヶ月．非常に気分がいい．
 
-_(2024-11-15) なんの勝利であったが，記憶にない．_
+_(2024-11-15) なんの勝利であったが，全く記憶にない．_
 
 ### 2016-09-01
 
 MS社，Xbox One上のファミコンエミュを承認．任天堂はなにかコメントするかもしれない．
-
 
 ### 2016-09-10
 
@@ -224,13 +222,13 @@ Googleやリクルートが取り組む理由--量子アニーリング理論の
 
 ### 2016-09-16
 
-海洋研究開発機構横浜研究所の一般公開日があります．地球シミュレータが見れるみたいです．詳細はこちら．
-cf. http://www.jamstec.go.jp/j/pr/public_open/yokohama/2016/index.html 
+海洋研究開発機構横浜研究所の一般公開日があります．地球シミュレータが見れるみたいです．
+詳細は[こちら](http://www.jamstec.go.jp/j/pr/public_open/yokohama/2016/index.html)．
 
 ### 2016-09-18
 
-早稲田大学石川先生の白黒写真をカラー化する技術，webサービスとしてお試しできるみたい．私には凄いのか分からないので，是非お試しください．
-cf. http://demos.algorithmia.com/colorize-photos/ 
+早稲田大学石川先生の白黒写真をカラー化する技術，webサービスとしてお試しできるみたい．私には凄いのか分からないので，
+[是非お試しください](http://demos.algorithmia.com/colorize-photos/)． 
 
 ### 2016-09-20
 
@@ -260,8 +258,8 @@ Not Magic…Quantum D-Wave 2X (Mandela Effects)
 
 ### 2016-09-16
 
-三菱「eKワゴン」の実燃費は発売直後からスペックと乖離 
-http://trendy.nikkeibp.co.jp/atcl/pickup/15/1008498/042200253/?n_cid=nbptrn_twbn 
+三菱「eKワゴン」の実燃費は発売直後からスペックと乖離 /
+[日経トレンディ](http://trendy.nikkeibp.co.jp/atcl/pickup/15/1008498/042200253/?n_cid=nbptrn_twbn)
 
 M＆Aの嵐が収まる気配はなく：半導体業界，次なる買収ターゲットは？ (1/5) - EE Times Japan
 
@@ -275,7 +273,9 @@ xbox oneで，ファミコン版マイクタイソンパンチアウトって，
 
 ### 2016-10-02
 
-ビッグデータのリアルタイム処理技術勉強会 に参加を申し込みました！ http://futureofdata.connpass.com/event/40077/?utm_campaign=event_participate_to_follower&utm_medium=twitter&utm_source=notifications
+ビッグデータの
+[リアルタイム処理技術勉強会](http://futureofdata.connpass.com/event/40077/?utm_campaign=event_participate_to_follower&utm_medium=twitter&utm_source=notifications)
+に参加を申し込みました！ 
 
 ### 2016-10-08
 
@@ -288,8 +288,8 @@ xbox oneで，ファミコン版マイクタイソンパンチアウトって，
 
 ### 2016-10-10
 
-初めて買った小説が「パン屋再襲撃」だった私としては，13日勝負だな．まあ，毎年「今年もだめだったか」って思うぐらいだけど． 
-https://twitter.com/nhk_kokusai/status/785426486278758400 
+初めて買った小説が「パン屋再襲撃」だった私としては，13日勝負だな．まあ，毎年「今年もだめだったか」って思うぐらいだけど．/
+[NHK国際](https://twitter.com/nhk_kokusai/status/785426486278758400)
 
 ### 2016-10-22
 
